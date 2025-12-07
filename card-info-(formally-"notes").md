@@ -16,3 +16,5 @@ A BMP file under 400 bytes can contain at most 112 pixels, with valid dimensions
 8×14
 
 16×7
+
+This leaves enough room for a pasting script or wallet key.
